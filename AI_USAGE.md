@@ -56,10 +56,3 @@ historia. Este arquivo complementa o historico de commits.
 - **Estado vs delegacao**: adapter guarda `final MPay` e delega setters ao
   objeto adaptado, preservando uma unica fonte de verdade (mais simples que
   duplicar campos).
-
-## Ajustes humanos sobre a saida da IA
-
-Esta solucao foi produzida com auxilio de IA e revisada/verificada por
-execucao real (`javac` + `java`). Nao houve sistema de terceiros real para
-integrar; a demonstracao usa `MpayImpl`. Artefatos mantidos minimos, como a
-questao pede. (Nenhuma alteracao adicional pendente.)
